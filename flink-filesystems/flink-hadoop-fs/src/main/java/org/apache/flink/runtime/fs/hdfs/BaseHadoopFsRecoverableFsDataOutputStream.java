@@ -65,7 +65,6 @@ public abstract class BaseHadoopFsRecoverableFsDataOutputStream
     @Override
     public void sync() throws IOException {
         out.hflush();
-        out.hsync();
     }
 
     @Override

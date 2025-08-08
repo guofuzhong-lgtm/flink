@@ -64,7 +64,7 @@ public class HadoopDataOutputStream extends FSDataOutputStream {
 
     @Override
     public void sync() throws IOException {
-        fdos.hsync();
+        fdos.hflush();
     }
 
     /**

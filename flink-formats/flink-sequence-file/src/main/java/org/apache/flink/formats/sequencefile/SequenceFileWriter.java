@@ -52,7 +52,7 @@ public class SequenceFileWriter<K extends Writable, V extends Writable>
 
     @Override
     public void flush() throws IOException {
-        writer.hsync();
+        writer.hflush();
     }
 
     @Override
